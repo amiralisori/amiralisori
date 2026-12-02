@@ -58,7 +58,7 @@ Project| Description
 
 <p align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=amiralisori&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=amiralisori&theme=tokyonight&hide_border=true"/>
+  
 </p><p align="center">
 </p>---
 

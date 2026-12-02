@@ -56,11 +56,11 @@ Project| Description
 
 📈 آمار GitHub
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=amiralisori&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-  
-</p><p align="center">
-</p>---
+<div align="center">
+  <img width="49%" src="./profile/stats.svg" alt="GitHub Statistics"/>
+  <img width="49%" src="./profile/top-langs.svg" alt="Top Languages"/>
+</div>
+
 
 🌐 ارتباط با من | Connect With Me
 

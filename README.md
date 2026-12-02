@@ -1,72 +1,87 @@
-<h1 align="center">سلام، من امیرعلی هستم! <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="35px"></h1>
-
-<h3 align="center">برنامه‌نویس پایتون | عاشق یادگیری چیزای جدید 🚀</h3>
-
-<p align="center">
-  <a href="https://amiralisori.ir" target="_blank">
-    <img src="https://img.shields.io/badge/وبسایت_شخصی-امیرعلی.ir-ff69b4?style=for-the-badge&logo=google-chrome&logoColor=white" alt="وبسایت شخصی"/>
+<h1 align="center">
+  سلام، من امیرعلی هستم!
+  <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="35px"/>
+</h1><h3 align="center">
+  Python Developer | Problem Solver | Lifelong Learner 🚀
+</h3><p align="center">
+  علاقه‌مند به برنامه‌نویسی، فناوری و تبدیل ایده‌های پیچیده به راهکارهای ساده و کاربردی.
+</p><p align="center">
+  <a href="https://amiralisori.ir">
+    <img src="https://img.shields.io/badge/Personal_Website-amiralisori.ir-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white"/>
   </a>
-</p>
+  <a href="https://linkedin.com/in/amiralisori">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>---
+
+👨‍💻 درباره من | About Me
+
+- 🐍 تمرکز اصلی من روی برنامه‌نویسی پایتون و توسعه نرم‌افزار است.
+- 🧠 در حال یادگیری مفاهیم پیشرفته پایتون، از جمله OOP، Multiple Inheritance و MRO.
+- 💻 علاقه‌مند به الگوریتم‌ها، حل مسئله و توسعه پروژه‌های کاربردی.
+- 🌐 به فناوری‌های نوظهور، هوش مصنوعی و بلاک‌چین علاقه دارم.
+- 📚 همیشه به دنبال یادگیری عمیق‌تر و ساختن چیزهای جدید هستم.
+
+«"The best way to learn is to build something."»
 
 ---
 
-## 👨‍💻 درباره من
-- 🌱 در حال یادگیری عمیق **Multiple Inheritance** و **MRO** در پایتون
-- 💬 هر سوالی درباره **پایتون شی‌گرا** داری، بپرس
-- 📫 چطور به من برسی **amyrlyswry7@gmail.com**
-- ⚡ حقیقت جالب: به Blockchain ساده‌سازی چیزای پیچیده علاقه دارم!
----
+🛠 مهارت‌ها و فناوری‌ها | Tech Stack
 
-## 🛠 مهارت‌ها و ابزارها
+Programming Languages
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
-  <br/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
-</p>
+  <img src="https://skillicons.dev/icons?i=python,js,cpp,cs" />
+</p>Tools & Technologies
 
----
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,linux,arduino" />
+</p>---
 
-## 📈 آمار گیت‌هاب
+🚀 پروژه‌های منتخب | Featured Projects
 
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=amiralisori&show_icons=true&theme=radical&hide_border=true" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=amiralisori&theme=radical&hide_border=true" />
-</div>
+در این بخش، پروژه‌هایی که بیشتر از همه روی آن‌ها کار می‌کنم یا به آن‌ها افتخار می‌کنم قرار می‌گیرند.
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amiralisori&layout=compact&theme=radical&hide_border=true" />
-</div>
+Project| Description
+🌐 Personal Website| وب‌سایت شخصی و فضای معرفی پروژه‌ها و فعالیت‌ها
+📊 UrbanPulse| پروژه تحلیل داده و یادگیری ماشین با تمرکز بر داده‌های شهری
 
-## 📫 بیا باهم ارتباط برقرار کنیم
+برای مشاهده سایر پروژه‌ها:
+
+<p align="center">
+  <a href="https://github.com/amiralisori?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>---
+
+📈 آمار GitHub
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=amiralisori&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=amiralisori&theme=tokyonight&hide_border=true"/>
+</p><p align="center">
+  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amiralisori&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
+</p>---
+
+🌐 ارتباط با من | Connect With Me
 
 <p align="center">
   <a href="https://amiralisori.ir">
-    <img src="https://img.shields.io/badge/Website-220ff4?style=for-the-badge&logo=google-chrome&logoColor=white" />
+    <img src="https://img.shields.io/badge/Website-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white"/>
   </a>
   <a href="https://linkedin.com/in/amiralisori">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:amyrlyswry7@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://github.com/amiralisori">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
+</p>---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=amiralisori&color=2563EB&style=flat-square&label=Profile+Views"/>
+</p><p align="center">
+  <i>Building, learning, and improving — one project at a time. ✨</i>
 </p>
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=amiralisori&color=039859&style=flat-square&label=تعداد+بازدید+از+پروفایل" />
-</div>
-
----
-
-✨ آخرین بروزرسانی: آوریل 2026

@@ -44,20 +44,6 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amiralisori&layout=compact&theme=radical&hide_border=true" />
 </div>
 
----
-
-## 🏆 پروژه ویژه: Company-Class
-
-<p align="center">
-  <a href="https://github.com/amiralisori/Company-Class">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=amiralisori&repo=Company-Class&theme=radical" />
-  </a>
-</p>
-
-> یه پروژه برای یادگیری عمیق Multiple Inheritance و Method Resolution Order (MRO) در پایتون با مثال‌های واقعی از دنیای شرکت‌ها
-
----
-
 ## 📫 بیا باهم ارتباط برقرار کنیم
 
 <p align="center">
